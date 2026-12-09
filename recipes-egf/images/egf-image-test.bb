@@ -34,4 +34,7 @@ IMAGE_INSTALL:remove = " connman-plugin-loopback"
 CORE_IMAGE_EXTRA_INSTALL:remove = "packagegroup-fsl-tools-benchmark"
 CORE_IMAGE_EXTRA_INSTALL:remove = "packagegroup-fsl-tools-gpu"
 
+# conflicts with imx93 without optee
+CORE_IMAGE_EXTRA_INSTALL:remove = "packagegroup-imx-security"
+
 IMAGE_ROOTFS_SIZE =   "2500000"
