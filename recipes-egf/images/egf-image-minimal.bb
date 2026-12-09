@@ -34,7 +34,9 @@ IMAGE_INSTALL:remove = " connman-plugin-ethernet"
 IMAGE_INSTALL:remove = " connman-plugin-loopback"
 
 IMAGE_FEATURES += " \
-    debug-tweaks \
+    allow-empty-password \
+    allow-root-login \
+    empty-root-password \
     package-management \
     ssh-server-openssh \
 "
